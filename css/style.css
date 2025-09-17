@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f2f2f2;
+  flex-direction: column;
+  gap: 30px;
+}
+#calculator {
+  position: relative;
+  width: 400px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+input[type="text"] {
+  width: 100%;
+  height: 50px;
+  border: none;
+  background: #f2f2f2;
+  text-align: center;
+  padding: 0 15px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  color: #333;
+}
+#operator {
+  height: 40px;
+  border: none;
+  background: #f2f2f2;
+  text-align: center;
+  padding: 0 15px;
+  font-size: 1.5rem;
+  border-radius: 10px;
+  color: #333;
+  appearance: none;
+}
+.submit-button {
+  width: 100%;
+  height: 50px;
+  border: none;
+  background: #4caf50;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.submit-button:hover {
+  background: #17881d;
+}
+#result {
+  user-select: all;
+}
+
+/* selection styles */
+
+select,
+::picker(select) {
+  appearance: none;
+}
+
+select {
+  border: 2px solid #dddddd;
+  background: #eeeeee;
+  border-radius: 5px;
+}
+
+select:hover,
+select:focus {
+  background: #dddddd;
+}
+
+option {
+  display: flex;
+  justify-content: center;
+  border: 2px solid #dddddd;
+  background: #eeeeee;
+  font-size: 1.4rem;
+}
+option:checked {
+  color: #4caf50;
+  background: #8282824a;
+}
+/* clear button */
+.clear-button {
+  width: 100%;
+  height: 50px;
+  border: none;
+  background: #f44336;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.clear-button:hover {
+  background: #c62828;
+}
