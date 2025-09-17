@@ -15,7 +15,7 @@ const calculate = () => {
 
   result.value = sum;
 
-  if (result.value === "NaN" || result.value === "Infinity") {
+  if (isNaN(result.value) || result.value === Infinity) {
     result.value = "Syntax Error";
   }
 };
